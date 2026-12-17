@@ -1,0 +1,14 @@
+{
+  "name": "tokenpilot", "version": "0.1.0", "private": true, "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "tsx server/index.ts",
+    "test": "tsx --test tests/unit/*.test.ts tests/integration/*.test.ts",
+    "test:e2e": "python3 tests/e2e/app.py",
+    "typecheck": "tsc -p tsconfig.json",
+    "typecheck:core": "tsc -p tsconfig.core.json"
+  },
+  "dependencies": { "react": "19.2.8", "react-dom": "19.2.8", "zod": "3.25.76" },
+  "devDependencies": { "@types/node": "26.6.3", "@types/react": "^19", "@types/react-dom": "^19", "esbuild": "0.28.2", "tsx": "4.23.12", "typescript": "6.0.3" }
+}

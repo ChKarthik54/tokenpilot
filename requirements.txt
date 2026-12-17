@@ -1,0 +1,4 @@
+# Python is used only for the browser tests (npm run test:e2e).
+# The app dependencies are listed in package.json.
+# After installing, also run: playwright install chromium
+playwright==1.63.0

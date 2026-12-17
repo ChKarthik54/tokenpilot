@@ -1,0 +1,985 @@
+{
+ "version": "2026-12-16.1",
+ "verifiedAt": "2026-12-16",
+ "models": [
+  {
+   "id": "claude-fable-5-2",
+   "provider": "Anthropic",
+   "name": "Claude Fable 5.2",
+   "description": "Anthropic's Fable-class model.",
+   "inputPricePerMillion": 8,
+   "outputPricePerMillion": 40,
+   "cachedInputPricePerMillion": 0.2,
+   "contextWindow": 1000000,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 4,
+    "output": 20,
+    "cachedInput": null
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges (1.25x input for 5 minutes) are not included."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "claude-opus-5-5",
+   "provider": "Anthropic",
+   "name": "Claude Opus 5.5",
+   "description": "For long-running agentic coding and knowledge work.",
+   "inputPricePerMillion": 4,
+   "outputPricePerMillion": 20,
+   "cachedInputPricePerMillion": 0.2,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": true,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 2,
+    "output": 10,
+    "cachedInput": null
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges (1.25x input for 5 minutes) are not included."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "claude-sonnet-5-5",
+   "provider": "Anthropic",
+   "name": "Claude Sonnet 5.5",
+   "description": "Mid-tier Claude model.",
+   "inputPricePerMillion": 2,
+   "outputPricePerMillion": 10,
+   "cachedInputPricePerMillion": 0.1,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": true,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 1,
+    "output": 5,
+    "cachedInput": null
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges (1.25x input for 5 minutes) are not included."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "claude-haiku-5-5",
+   "provider": "Anthropic",
+   "name": "Claude Haiku 5.5",
+   "description": "For high-volume, latency-sensitive work such as classification and extraction.",
+   "inputPricePerMillion": 0.1,
+   "outputPricePerMillion": 0.5,
+   "cachedInputPricePerMillion": 0.01,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 128000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": true,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.05,
+    "output": 0.25,
+    "cachedInput": null
+   },
+   "longContext": {
+    "threshold": 100000,
+    "inclusive": false,
+    "rates": {
+     "input": 0.5,
+     "output": 2.5,
+     "cachedInput": 0.05
+    },
+    "batch": {
+     "input": 0.25,
+     "output": 1.25,
+     "cachedInput": null
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges (1.25x input for 5 minutes) are not included.",
+    "Prompts over 100,000 tokens pay higher rates on the whole request."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "claude-haiku-4-5",
+   "provider": "Anthropic",
+   "name": "Claude Haiku 4.5",
+   "description": "Previous Haiku generation.",
+   "inputPricePerMillion": 1,
+   "outputPricePerMillion": 5,
+   "cachedInputPricePerMillion": 0.1,
+   "contextWindow": 200000,
+   "maxOutputTokens": 64000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": true,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.5,
+    "output": 2.5,
+    "cachedInput": null
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges (1.25x input for 5 minutes) are not included."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gpt-6.3-astra",
+   "provider": "OpenAI",
+   "name": "GPT-6.3 Astra",
+   "description": "OpenAI flagship for complex reasoning and coding.",
+   "inputPricePerMillion": 8,
+   "outputPricePerMillion": 40,
+   "cachedInputPricePerMillion": 0.4,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://developers.openai.com/api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 4,
+    "output": 20,
+    "cachedInput": 0.2
+   },
+   "longContext": {
+    "threshold": 272000,
+    "inclusive": false,
+    "rates": {
+     "input": 16,
+     "output": 60,
+     "cachedInput": 0.8
+    },
+    "batch": {
+     "input": 8,
+     "output": 30,
+     "cachedInput": 0.4
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges are not included. Regional processing adds 10%."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gpt-6.2-sol",
+   "provider": "OpenAI",
+   "name": "GPT-6.2 Sol",
+   "description": "Balances intelligence and cost.",
+   "inputPricePerMillion": 2,
+   "outputPricePerMillion": 10,
+   "cachedInputPricePerMillion": 0.1,
+   "contextWindow": 1050000,
+   "maxOutputTokens": 128000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://developers.openai.com/api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 1,
+    "output": 5,
+    "cachedInput": 0.05
+   },
+   "longContext": {
+    "threshold": 272000,
+    "inclusive": false,
+    "rates": {
+     "input": 4,
+     "output": 15,
+     "cachedInput": 0.2
+    },
+    "batch": {
+     "input": 2,
+     "output": 7.5,
+     "cachedInput": 0.1
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges are not included. Regional processing adds 10%."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gpt-6.1-sol",
+   "provider": "OpenAI",
+   "name": "GPT-6.1 Sol",
+   "description": "For complex coding and professional work.",
+   "inputPricePerMillion": 2,
+   "outputPricePerMillion": 10,
+   "cachedInputPricePerMillion": 0.1,
+   "contextWindow": 1050000,
+   "maxOutputTokens": 128000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": true,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://developers.openai.com/api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 1,
+    "output": 5,
+    "cachedInput": 0.05
+   },
+   "longContext": {
+    "threshold": 272000,
+    "inclusive": false,
+    "rates": {
+     "input": 4,
+     "output": 15,
+     "cachedInput": 0.2
+    },
+    "batch": {
+     "input": 2,
+     "output": 7.5,
+     "cachedInput": 0.1
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges are not included. Regional processing adds 10%.",
+    "Tool calling requires the Responses API."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gpt-6.1-terra",
+   "provider": "OpenAI",
+   "name": "GPT-6.1 Terra",
+   "description": "Mid-priced GPT-6.1 model.",
+   "inputPricePerMillion": 1,
+   "outputPricePerMillion": 5,
+   "cachedInputPricePerMillion": 0.05,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://developers.openai.com/api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.5,
+    "output": 2.5,
+    "cachedInput": 0.025
+   },
+   "longContext": {
+    "threshold": 272000,
+    "inclusive": false,
+    "rates": {
+     "input": 2,
+     "output": 7.5,
+     "cachedInput": 0.1
+    },
+    "batch": {
+     "input": 1,
+     "output": 3.75,
+     "cachedInput": 0.05
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges are not included. Regional processing adds 10%."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gpt-6-luna",
+   "provider": "OpenAI",
+   "name": "GPT-6 Luna",
+   "description": "For focused, high-volume tasks.",
+   "inputPricePerMillion": 0.1,
+   "outputPricePerMillion": 0.5,
+   "cachedInputPricePerMillion": 0.01,
+   "contextWindow": 1050000,
+   "maxOutputTokens": 128000,
+   "maxInputTokens": 922000,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://developers.openai.com/api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.05,
+    "output": 0.25,
+    "cachedInput": 0.005
+   },
+   "longContext": {
+    "threshold": 272000,
+    "inclusive": false,
+    "rates": {
+     "input": 0.2,
+     "output": 0.75,
+     "cachedInput": 0.02
+    },
+    "batch": {
+     "input": 0.1,
+     "output": 0.375,
+     "cachedInput": 0.01
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "Cache-write charges are not included. Regional processing adds 10%."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gemini-3.8-flash",
+   "provider": "Google",
+   "name": "Gemini 3.8 Flash",
+   "description": "Flash model for software engineering and agent workflows.",
+   "inputPricePerMillion": 0.75,
+   "outputPricePerMillion": 3.75,
+   "cachedInputPricePerMillion": 0.075,
+   "contextWindow": 1048576,
+   "maxOutputTokens": 65536,
+   "maxInputTokens": null,
+   "contextMode": "input",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://ai.google.dev/gemini-api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.375,
+    "output": 1.875,
+    "cachedInput": 0.0375
+   },
+   "longContext": null,
+   "priceChanges": [
+    {
+     "from": "2027-01-01",
+     "rates": {
+      "input": 1.5,
+      "output": 7.5,
+      "cachedInput": 0.15
+     },
+     "batch": {
+      "input": 0.75,
+      "output": 3.75,
+      "cachedInput": 0.075
+     }
+    }
+   ],
+   "pricingNotes": [
+    "Context-cache storage fees are not included.",
+    "Introductory price. Doubles on 2027-01-01.",
+    "Source copy may lag the live page."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gemini-3.1-pro-preview",
+   "provider": "Google",
+   "name": "Gemini 3.1 Pro Preview",
+   "description": "Preview Pro model.",
+   "inputPricePerMillion": 2,
+   "outputPricePerMillion": 12,
+   "cachedInputPricePerMillion": 0.2,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://ai.google.dev/gemini-api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 1,
+    "output": 6,
+    "cachedInput": 0.2
+   },
+   "longContext": {
+    "threshold": 200000,
+    "inclusive": false,
+    "rates": {
+     "input": 4,
+     "output": 18,
+     "cachedInput": 0.4
+    },
+    "batch": {
+     "input": 2,
+     "output": 9,
+     "cachedInput": 0.4
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "Context-cache storage fees are not included.",
+    "Preview model."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gemini-3.5-flash-lite",
+   "provider": "Google",
+   "name": "Gemini 3.5 Flash-Lite",
+   "description": "Low-cost Flash-Lite model.",
+   "inputPricePerMillion": 0.3,
+   "outputPricePerMillion": 2.5,
+   "cachedInputPricePerMillion": 0.03,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://ai.google.dev/gemini-api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.15,
+    "output": 1.25,
+    "cachedInput": 0.02
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Context-cache storage fees are not included."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gemini-3.1-flash-lite",
+   "provider": "Google",
+   "name": "Gemini 3.1 Flash-Lite",
+   "description": "For high-volume agent tasks, translation and data processing.",
+   "inputPricePerMillion": 0.25,
+   "outputPricePerMillion": 1.5,
+   "cachedInputPricePerMillion": 0.025,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://ai.google.dev/gemini-api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.125,
+    "output": 0.75,
+    "cachedInput": 0.0125
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Context-cache storage fees are not included.",
+    "Text, image and video rate."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gemini-2.5-flash-lite",
+   "provider": "Google",
+   "name": "Gemini 2.5 Flash-Lite",
+   "description": "Older low-cost model.",
+   "inputPricePerMillion": 0.1,
+   "outputPricePerMillion": 0.4,
+   "cachedInputPricePerMillion": 0.01,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://ai.google.dev/gemini-api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 0.05,
+    "output": 0.2,
+    "cachedInput": 0.01
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Context-cache storage fees are not included.",
+    "Text, image and video rate."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "gemini-4-argon",
+   "provider": "Google",
+   "name": "Gemini 4 Argon",
+   "description": "Marked deprecated on Google's model page, so it is never recommended.",
+   "inputPricePerMillion": 4,
+   "outputPricePerMillion": 20,
+   "cachedInputPricePerMillion": 0.2,
+   "contextWindow": 1048576,
+   "maxOutputTokens": 65536,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://ai.google.dev/gemini-api/docs/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 2,
+    "output": 10,
+    "cachedInput": 0.1
+   },
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Context-cache storage fees are not included."
+   ],
+   "isActive": false
+  },
+  {
+   "id": "deepseek-flash",
+   "provider": "DeepSeek",
+   "name": "DeepSeek V4.1 Flash",
+   "description": "DeepSeek's low-cost model with thinking and non-thinking modes.",
+   "inputPricePerMillion": 0.3,
+   "outputPricePerMillion": 1.2,
+   "cachedInputPricePerMillion": 0.006,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 384000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": true,
+    "tools": true,
+    "structuredOutput": true
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://api-docs.deepseek.com/quick_start/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": null,
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Peak rates shown. Off-peak rates are half (all times outside 01:00-04:00 and 06:00-10:00 UTC on weekdays)."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "deepseek-v4-pro",
+   "provider": "DeepSeek",
+   "name": "DeepSeek V4 Pro",
+   "description": "DeepSeek's larger model.",
+   "inputPricePerMillion": 1.32,
+   "outputPricePerMillion": 3.96,
+   "cachedInputPricePerMillion": 0.044,
+   "contextWindow": 1000000,
+   "maxOutputTokens": 384000,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": false,
+    "tools": true,
+    "structuredOutput": true
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://api-docs.deepseek.com/quick_start/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": null,
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "Peak rates shown. Off-peak rates are half (all times outside 01:00-04:00 and 06:00-10:00 UTC on weekdays)."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "grok-4.7",
+   "provider": "xAI",
+   "name": "Grok 4.7",
+   "description": "xAI Grok model.",
+   "inputPricePerMillion": 2,
+   "outputPricePerMillion": 6,
+   "cachedInputPricePerMillion": 0.5,
+   "contextWindow": 500000,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://docs.x.ai/developers/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 1.6,
+    "output": 4.8,
+    "cachedInput": 0.4
+   },
+   "longContext": {
+    "threshold": 200000,
+    "inclusive": true,
+    "rates": {
+     "input": 4,
+     "output": 12,
+     "cachedInput": 1
+    },
+    "batch": {
+     "input": 3.2,
+     "output": 9.6,
+     "cachedInput": 0.8
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "The official pricing page lists no maximum output."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "grok-4.3",
+   "provider": "xAI",
+   "name": "Grok 4.3",
+   "description": "Lower-priced Grok model with a 1M context.",
+   "inputPricePerMillion": 1.25,
+   "outputPricePerMillion": 2.5,
+   "cachedInputPricePerMillion": 0.2,
+   "contextWindow": 1000000,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://docs.x.ai/developers/pricing",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": {
+    "input": 1,
+    "output": 2,
+    "cachedInput": 0.16
+   },
+   "longContext": {
+    "threshold": 200000,
+    "inclusive": true,
+    "rates": {
+     "input": 2.5,
+     "output": 5,
+     "cachedInput": 0.4
+    },
+    "batch": {
+     "input": 2,
+     "output": 4,
+     "cachedInput": 0.32
+    }
+   },
+   "priceChanges": [],
+   "pricingNotes": [
+    "The official pricing page lists no maximum output."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "mistral-large-4",
+   "provider": "Mistral",
+   "name": "Mistral Large 4",
+   "description": "Mistral's large model.",
+   "inputPricePerMillion": 0.7,
+   "outputPricePerMillion": 2.1,
+   "cachedInputPricePerMillion": 0.07,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://docs.mistral.ai/inference/pricing.md",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": null,
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "The official page lists no batch rate or context limit.",
+    "Some third-party sites quote different rates."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "mistral-small-4",
+   "provider": "Mistral",
+   "name": "Mistral Small 4",
+   "description": "Low-cost Mistral model.",
+   "inputPricePerMillion": 0.15,
+   "outputPricePerMillion": 0.6,
+   "cachedInputPricePerMillion": null,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://docs.mistral.ai/inference/pricing.md",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": null,
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "The official page lists no batch rate or context limit."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "ministral-3-8b",
+   "provider": "Mistral",
+   "name": "Ministral 3 8B",
+   "description": "Small model for simple high-volume work.",
+   "inputPricePerMillion": 0.15,
+   "outputPricePerMillion": 0.15,
+   "cachedInputPricePerMillion": null,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://docs.mistral.ai/inference/pricing.md",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": null,
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "The official page lists no batch rate or context limit."
+   ],
+   "isActive": true
+  },
+  {
+   "id": "ministral-3-3b",
+   "provider": "Mistral",
+   "name": "Ministral 3 3B",
+   "description": "Smallest Ministral model.",
+   "inputPricePerMillion": 0.1,
+   "outputPricePerMillion": 0.1,
+   "cachedInputPricePerMillion": null,
+   "contextWindow": null,
+   "maxOutputTokens": null,
+   "maxInputTokens": null,
+   "contextMode": "combined",
+   "capabilities": {
+    "vision": null,
+    "tools": null,
+    "structuredOutput": null
+   },
+   "supportedTasks": [],
+   "qualityScore": null,
+   "speedScore": null,
+   "scoringMethodology": null,
+   "pricingSource": "https://docs.mistral.ai/inference/pricing.md",
+   "pricingVerifiedAt": "2026-12-16",
+   "pricingStatus": "verified",
+   "batch": null,
+   "longContext": null,
+   "priceChanges": [],
+   "pricingNotes": [
+    "The official page lists no batch rate or context limit."
+   ],
+   "isActive": true
+  }
+ ]
+}
